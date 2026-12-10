@@ -42,7 +42,15 @@ while True:
             print("Status: Sufficient Inventory")
 
     elif choice == "2":
-        print(inventory)
+        print("\n===== CURRENT INVENTORY =====")
+
+        if not inventory:
+            print("No ingredients in inventory.")
+
+        else:
+            for item in inventory:
+                print(item["name"])
+
     elif choice == "3":
         print("Exiting inventory system...")
         print("Exited successfully.")
